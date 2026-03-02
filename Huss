@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>Sug'urta ma'lumotlari</title>
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background:#f4f4f4;
+        margin:0;
+        padding:20px;
+}
+    .container{
+        max-width:700px;
+        margin:auto;
+        background:white;
+        padding:20px;
+        border-radius:10px;
+        box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+    h2{
+        text-align:center;
+        margin-bottom:20px;
+    }
+    .row{
+        display:grid;
+        grid-template-columns: 1fr 1fr;
+        margin-bottom:10px;
+    }
+    .label{
+        background:#e9e9e9;
+        padding:12px;
+        font-weight:bold;
+        border-radius:5px 0 0 5px;
+    }
+    .value{
+        background:#fdfdfd;
+        padding:12px;
+        border-radius:0 5px 5px 0;
+    }
+    a{
+        color:#007bff;
+        text-decoration:none;
+        font-weight:bold;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Qidiruv natijalari</h2>
+
+    <div class="row">
+        <div class="label">Sug'urta kompaniya:</div>
+        <div class="value">"NEO INSURANCE CORP" AJ</div>
+    </div>
+
+    <div class="row">
+        <div class="label">Sug'urta qildiruvchi:</div>
+        <div class="value">FARMONOV FOZIL FARHOD O'G'LI</div>
+    </div>
+
+    <div class="row">
+        <div class="label">Sug'urta turlari (klasslari):</div>
+        <div class="value">1-klass. Baxtsiz hodisalardan ehtiyot shart sug'urta qilish</div>
+    </div>
+
+    <div class="row">
+        <div class="label">Sug'urta obyekti:</div>
+        <div class="value">Jismoniy shaxs: FARMONOV FOZIL FARHOD O'G'LI</div>
+    </div>
+
+    <div class="row">
+        <div class="label">Sug'urta shakli:</div>
+        <div class="value">Ixtiyoriy</div>
+    </div>
+
+    <div class="row">
+        <div class="label">Polis seriyasi va raqami:</div>
+        <div class="value">ENID 0214257</div>
+    </div>
+
+    <div class="row">
+        <div class="label">Sug'urta shartnomasining seriyasi va raqami:</div>
+        <div class="value">1466159</div>
+    </div>
+
+    <div class="row">
+        <div class="label">Polisni amal qilish muddati:</div>
+        <div class="value">02.03.2026 - 01.03.2027</div>
+    </div>
+
+    <div class="row">
+        <div class="label">Polisning joriy holati:</div>
+        <div class="value">Amalda</div>
+    </div>
+
+    <div class="row">
+        <div class="label">Sug'urta mukofoti miqdori (so'm):</div>
+        <div class="value">10000</div>
+    </div>
+
+    <div class="row">
+        <div class="label">Sug'urta summasi (so'm):</div>
+        <div class="value">1000000</div>
+    </div>
+
+    <div class="row">
+        <div class="label">Sug'urta kompaniya manzili:</div>
+        <div class="value">Toshkent shahri, Mirobod ko'chasi, 9A-uy</div>
+    </div>
+
+    <div class="row">
+        <div class="label">Sug'urta kompaniya telefon raqami:</div>
+        <div class="value">+998 (71) 202-55-66</div>
+    </div>
+
+    <div class="row">
+        <div class="label">PDF versiyasiga havola:</div>
+        <div class="value"><a href="#">Yuklab olish</a></div>
+    </div>
+
+</div>
+
+</body>
+</html>
